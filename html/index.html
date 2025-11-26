@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container" class="hidden">
+        <div class="header">
+            <h1>📋 Script Viewer</h1>
+            <div class="header-actions">
+                <button id="refreshBtn" class="btn btn-refresh">🔄 Refresh</button>
+                <button id="closeBtn" class="btn btn-close">✖</button>
+            </div>
+        </div>
+        
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search scripts...">
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Total Scripts:</span>
+                <span id="totalScripts" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Running:</span>
+                <span id="runningScripts" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Stopped:</span>
+                <span id="stoppedScripts" class="stat-value">0</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div id="resourceList" class="resource-list">
+                <!-- Resources will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
